@@ -62,12 +62,12 @@ export const certifications = [
       "https://drive.google.com/file/d/1vMxs-nFyuhA8ilh_OgpE2-KX_bY88Ir4/view?usp=sharing",
   },
   {
-  id: 8,
-  title: "Exploratory Data Analysis for Machine Learning",
-  organization: "IBM (Coursera)",
-  date: "Dec 2026",
-  image: "/ibm.png",
-  credentialUrl:
-    "https://drive.google.com/file/d/1x-XYqFS1Rei5WousGp6aUweFAL4RxpNH/view?usp=sharing",
-},
+    id: 8,
+    title: "Exploratory Data Analysis for Machine Learning",
+    organization: "IBM (Coursera)",
+    date: "Dec 2026",
+    image: "/ibm.png",
+    credentialUrl:
+      "https://drive.google.com/file/d/1x-XYqFS1Rei5WousGp6aUweFAL4RxpNH/view?usp=sharing",
+  },
 ];
