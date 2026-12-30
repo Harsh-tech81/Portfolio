@@ -172,7 +172,7 @@ All portfolio content is modular and isolated in `client/src/data/`, making it e
 | `skills.jsx`         | Skills grouped by category (Frontend, Backend, AI/ML, Architecture, etc.) with custom icons |
 | `projects.js`        | Project showcase — tech stacks, descriptions, features, and GitHub/Live links               |
 | `certifications.js`  | Hackathon achievements, certifications, and badges                                          |
-| `codingProfiles.jsx` | Competitive programming stats (LeetCode, CodeChef, Codeforces, GFG) with ratings            |
+| `codingProfiles.jsx` | Competitive programming stats (LeetCode, CodeChef, GFG) with ratings                          |
 | `education.js`       | Academic history with grades and duration                                                   |
 | `experience.js`      | Work experience (currently a placeholder for future entries)                                |
 | `navLinks.js`        | Navigation menu items and section anchors                                                   |
@@ -293,6 +293,7 @@ The output will be generated in the `dist/` directory, ready to be deployed to p
 
 ## 🏆 Certifications & Achievements
 
+- 📜 **Exploratory Data Analysis for Machine Learning** — IBM (Coursera) (Dec 2026)
 - 🥇 **Semi-Finalist** — Flipkart GRiD 8.0 (Aug 2026)
 - 🏅 **Hack4Delhi Hackathon** — NSUT, Delhi (Dec 2025)
 - 🏅 **ByteVerse 7.0 Hackathon** — NIT Patna (Apr 2025)
@@ -308,7 +309,6 @@ The output will be generated in the `dist/` directory, ready to be deployed to p
 | ------------------------------------------------------------------ | -------------- | ---------- |
 | [LeetCode](https://leetcode.com/u/Harsh_kr-123)                    | Harsh_kr-123   | 1656       |
 | [CodeChef](https://www.codechef.com/users/harshkumar12)            | harshkumar12   | 1416       |
-<!-- | [Codeforces](https://codeforces.com/profile/harshkr.221104)        | harshkr.221104 | 1015       | -->
 | [GeeksforGeeks](https://www.geeksforgeeks.org/profile/harshkrrrpu) | harshkrrrpu    | —          |
 
 ---

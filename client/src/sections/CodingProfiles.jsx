@@ -122,7 +122,7 @@ const CodingProfiles = () => {
         />
         
         <AnimatedSection variants={staggerContainer} className="mt-12">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 xl:gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 xl:gap-8 max-w-5xl mx-auto">
             {codingProfiles.map((profile, index) => {
               const Icon = profile.icon;
               return (
