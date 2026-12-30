@@ -4,7 +4,7 @@ export const education = [
     degree: 'B.Tech in Computer Science and Engineering',
     institution: 'National Institute of Technology, Patna',
     duration: '2024 - 2028',
-    grade: '8.75/10',
+    grade: '8.83/10',
     description: 'Pursuing Bachelor of Technology in Computer Science and Engineering.',
     current: true,
   },
